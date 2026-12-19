@@ -15,29 +15,20 @@ To write a Python program that evaluates and prints the results of boolean and a
 8. Print the value of `d` with the label "d:".
 
 ## 💻 Program
+
+~~~
 a = 0 == True
-
 b = False == False
-
 c = True + True
-
 d = False + 9
 
 print("a is", a)
-
 print("b is", b)
-
 print("c:", c)
-
 print("d:", d)
+~~~
 
 ## Output
-a is False
-
-b is True
-
-c: 2
-
-d: 9
+<img width="535" height="112" alt="image" src="https://github.com/user-attachments/assets/35918495-4dcd-4306-999f-05d0e9c51f33" />
 ## Result
-Thus, the Python program was successfully executed to demonstrate Boolean comparison and arithmetic operations.
+Thus the Given Program is Successfully Done 
